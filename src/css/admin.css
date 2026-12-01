@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rouge+Script&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rouge+Script&display=swap');
 
 :root{
     --rosa-principal: #D96C83;
@@ -82,8 +82,8 @@ header img{
 }
 
 .text-home h2{
-    font-family: 'Poppins', sans-serif;
-    font-weight: 500;
+    font-family: 'Outfit', sans-serif;
+    font-weight: 600;
     color: var(--preto-suave);
 }
 
@@ -99,9 +99,9 @@ header img{
 
 .line{
     width: 100%;
-    height: 0.3rem;
+    height: 0.2rem;
     background-color: var(--cinza-claro);
-    border-radius: 2rem;
+    border-radius: 5rem;
 }
 
 .financial-summary{
@@ -123,7 +123,7 @@ header img{
 }
 
 .card{
-    height: 10rem;
+    height: 9rem;
     width: 10rem;
     background-color: #fff;
     border-radius: 1.5rem;
@@ -133,9 +133,10 @@ header img{
 
 .card i{
     font-size: 1.8rem;
-    background-color: var(--rosa-principal);
+    background-color: var(--rosa-suave);
     padding: 0.8rem;
     border-radius: 50%;
+    color: var(--rosa-principal);
 }
 
 .card p{
@@ -144,6 +145,7 @@ header img{
 }
 
 .destac-card{
-    font-family: 'Cormorant Garamond', sans-serif;
+    font-family: 'Outfit', sans-serif;
     font-size: 1.5rem;
+    font-weight: 800;
 }
